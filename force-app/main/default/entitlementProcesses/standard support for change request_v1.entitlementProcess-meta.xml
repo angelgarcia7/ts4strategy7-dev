@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EntitlementProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <SObjectType>ChangeRequest</SObjectType>
+    <active>true</active>
+    <businessHours>Default</businessHours>
+    <description>Standard Support for Change Request</description>
+    <entryStartDateField>ChangeRequest.CreatedDate</entryStartDateField>
+    <exitCriteriaFilterItems>
+        <field>ChangeRequest.IsClosed</field>
+        <operation>equals</operation>
+        <value>true</value>
+    </exitCriteriaFilterItems>
+    <isVersionDefault>true</isVersionDefault>
+    <milestones>
+        <milestoneName>Acknowledging Change</milestoneName>
+        <minutesToComplete>240</minutesToComplete>
+        <useCriteriaStartTime>true</useCriteriaStartTime>
+    </milestones>
+    <name>Standard Support for Change Request</name>
+    <versionMaster>552hm000000YKds</versionMaster>
+    <versionNumber>1</versionNumber>
+</EntitlementProcess>

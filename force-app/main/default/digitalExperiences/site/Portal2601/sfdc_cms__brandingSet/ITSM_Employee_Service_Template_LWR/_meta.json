@@ -1,0 +1,5 @@
+{
+  "apiName" : "ITSM_Employee_Service_Template_LWR",
+  "type" : "sfdc_cms__brandingSet",
+  "path" : "brandingSets"
+}

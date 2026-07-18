@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Policy Acknowledgement",
+  "contentBody" : {
+    "activeViewId" : "policy_acknowledgement",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "policy-acknowledgement",
+    "urlPrefix" : "policy-acknowledgement"
+  },
+  "urlName" : "policy-acknowledgement"
+}

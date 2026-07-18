@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Knowledge</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Knowledge</value>
+    </caseValues>
+    <layouts>
+        <layout>Knowledge Layout</layout>
+        <sections>
+            <label></label>
+            <section>Configuration Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Known Error</layout>
+        <sections>
+            <label></label>
+            <section>Configuration Details</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label></label>
+        <name>Known_Error</name>
+    </recordTypes>
+    <recordTypes>
+        <label></label>
+        <name>TroubleShooting</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Critical_Incident_RoutingConfig_Incident</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Critical Incident</label>
+    <queue>Critical_Incident_RoutingConfig</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

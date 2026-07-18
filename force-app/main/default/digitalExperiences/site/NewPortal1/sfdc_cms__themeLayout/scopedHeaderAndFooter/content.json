@@ -1,0 +1,324 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "Scoped Header and Footer",
+  "contentBody" : {
+    "component" : {
+      "attributes" : {
+        "hideThemeFooter" : false,
+        "showThemeFooterAtBottom" : true,
+        "stickyThemeHeader" : false
+      },
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "0px",
+            "dxpStyle" : {
+              "padding" : {
+                "bottom" : "24px",
+                "left" : "0px",
+                "right" : "0px",
+                "top" : "16px"
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "row",
+            "layoutDirectionTablet" : "row",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"249768e9-0dd2-4023-b727-0ccaf9a9f568\",\"columns\":[{\"UUID\":\"90258423-d60b-4a15-937f-feb2a48f50c9\",\"columnName\":\"Column 1\",\"columnKey\":\"headerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : {
+                  "padding" : {
+                    "bottom" : "0px",
+                    "top" : "0px"
+                  }
+                },
+                "headerLayout" : "LogoLeft",
+                "slotOneWidth" : "",
+                "slotThreeWidth" : "112px",
+                "slotTwoWidth" : "",
+                "spaceBetweenSlots" : "64px"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "left",
+                    "imageInfo" : "",
+                    "imageInfoMobile" : "",
+                    "logoWidth" : 200
+                  },
+                  "definition" : "dxp_content_layout:siteLogo",
+                  "id" : "7f619b45-0918-4449-99e8-a1df88715ef0",
+                  "type" : "component"
+                } ],
+                "id" : "5737cd86-760f-4c6b-9a65-8b4385262d20",
+                "name" : "siteLogo",
+                "title" : "Add component",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : { },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : {
+                        "activeLineColor" : "rgb(255, 255, 255)",
+                        "activeLineWeight" : "4px",
+                        "backgroundColor" : "rgba(255, 255, 255, 0)",
+                        "dropdownAccordionIconSize" : "x-small",
+                        "dropdownActiveLineColor" : "rgba(0, 0, 0, 0)",
+                        "dropdownActiveLineWeight" : "0px",
+                        "dropdownBackgroundActiveColor" : "rgba(255, 255, 255)",
+                        "dropdownBackgroundColor" : "rgb(255, 255, 255)",
+                        "dropdownBackgroundHoverColor" : "#EEF0FD",
+                        "dropdownBorderColor" : "rgba(0, 0, 0, 0)",
+                        "dropdownBottomBorderRadius" : "12px",
+                        "dropdownFontSizeOverride" : "",
+                        "dropdownFontWeightOverride" : "300",
+                        "dropdownHoverLineColor" : "rgba(0, 0, 0, 0)",
+                        "dropdownItemPadding" : "{\"top\":\"16px\",\"right\":\"16px\",\"bottom\":\"16px\",\"left\":\"16px\"}",
+                        "dropdownLineHeightOverride" : "",
+                        "dropdownMenuPadding" : "{\"top\":\"8px\",\"bottom\":\"8px\"}",
+                        "dropdownOverrideTextStyle" : false,
+                        "dropdownShowDividerLines" : false,
+                        "dropdownTextActiveColor" : "#4D55BA",
+                        "dropdownTextColor" : "#5867E8",
+                        "dropdownTextDecorationOverride" : "",
+                        "dropdownTextHoverColor" : "#4D55BA",
+                        "dropdownTextStyle" : "body-regular",
+                        "dropdownTopBorderRadius" : "12px",
+                        "fontSizeOverride" : "",
+                        "fontWeightOverride" : "",
+                        "hoverLineColor" : "rgb(0, 0, 0, 0)",
+                        "iconSize" : "x-small",
+                        "itemBackgroundActiveColor" : "rgba(255, 255, 255, 0)",
+                        "itemBackgroundHoverColor" : "rgba(255, 255, 255, 0.15)",
+                        "lineHeightOverride" : "",
+                        "menuHorizontalAlignment" : "left",
+                        "navigationMenuEditor" : "ITSM_Menu1",
+                        "overrideTextStyle" : false,
+                        "showHomeLink" : true,
+                        "showParentMenuIcon" : true,
+                        "spaceBetweenMenuItems" : "24px",
+                        "textActiveColor" : "rgb(255, 255, 255)",
+                        "textColor" : "rgb(255, 255, 255)",
+                        "textDecorationOverride" : "",
+                        "textHoverColor" : "rgb(255, 255, 255)",
+                        "textStyle" : "body-regular"
+                      },
+                      "definition" : "community_navigation:customizableNavigationBarContainer",
+                      "id" : "08442a5c-29c1-4124-9a33-28f292807b2d",
+                      "type" : "component"
+                    } ],
+                    "id" : "bf5497f8-aff4-4da5-b3fc-d87c7b985981",
+                    "name" : "desktop",
+                    "title" : "Desktop View",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "burgerIconColor" : "rgb(255, 255, 255)",
+                        "burgerIconHorizontalAlignment" : "left",
+                        "modalAccordionIconSize" : "x-small",
+                        "modalActiveBackgroundColor" : "rgba(255, 255, 255, 0)",
+                        "modalActiveLineWeight" : "4px",
+                        "modalBackgroundColor" : "rgb(255, 255, 255)",
+                        "modalFontSizeOverride" : "",
+                        "modalFontWeightOverride" : "",
+                        "modalItemPadding" : "{\"top\":\"16px\",\"bottom\":\"16px\",\"left\":\"16px\",\"right\":\"16px\"}",
+                        "modalLineHeightOverride" : "",
+                        "modalMenuPadding" : "{\"top\":\"8px\",\"bottom\":\"8px\",\"left\":\"0px\",\"right\":\"0px\"}",
+                        "modalOverrideTextStyle" : false,
+                        "modalShowDividerLines" : false,
+                        "modalSubmenuFontSizeOverride" : "",
+                        "modalSubmenuFontWeightOverride" : "300",
+                        "modalSubmenuLineHeightOverride" : "",
+                        "modalSubmenuOverrideTextStyle" : false,
+                        "modalSubmenuTextDecorationOverride" : "",
+                        "modalSubmenuTextStyle" : "body-regular",
+                        "modalTextActiveColor" : "#5867E8",
+                        "modalTextColor" : "#5867E8",
+                        "modalTextDecorationOverride" : "",
+                        "modalTextStyle" : "body-regular",
+                        "showHomeLink" : true
+                      },
+                      "definition" : "community_navigation:customizableNavigationHamburgerMenuContainer",
+                      "id" : "272d8c27-d99e-4917-bfcc-479c20f4b8dc",
+                      "type" : "component"
+                    } ],
+                    "id" : "caf13f3d-77fb-438c-b51a-3b9a32e0b635",
+                    "name" : "mobile",
+                    "title" : "Mobile View",
+                    "type" : "region"
+                  } ],
+                  "definition" : "community_navigation:customizableNavigationMenu",
+                  "id" : "0429c218-ccd7-4862-9b12-d1cd3f6b04ca",
+                  "type" : "component"
+                } ],
+                "id" : "bc1be9ad-73a0-4b4b-8a56-990bea94ac16",
+                "name" : "navigation",
+                "title" : "Add component",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundImageConfig" : "",
+                    "backgroundImageOverlay" : "rgba(0,0,0,0)",
+                    "componentSpacerSize" : "0px",
+                    "dxpStyle" : {
+                      "padding" : {
+                        "bottom" : "0px",
+                        "left" : "0px",
+                        "right" : "0px",
+                        "top" : "0px"
+                      }
+                    },
+                    "layoutDirectionDesktop" : "row",
+                    "layoutDirectionMobile" : "row",
+                    "layoutDirectionTablet" : "row",
+                    "maxContentWidth" : "",
+                    "sectionColumnGutterWidth" : "1rem",
+                    "sectionConfig" : "{\"UUID\":\"6a7f73fb-944c-492e-90a3-569caddf4f52\",\"columns\":[{\"UUID\":\"7c9eb863-ce2f-43da-b97f-4dfccb12c769\",\"columnName\":\"Columns 1\",\"columnKey\":\"notifications\",\"columnWidth\":\"6\",\"seedComponents\":null},{\"UUID\":\"71a356e3-a941-4994-8f12-8cc93913aec2\",\"columnName\":\"Columns 2\",\"columnKey\":\"userProfileMenu\",\"columnWidth\":\"6\",\"seedComponents\":null}]}",
+                    "sectionMinHeight" : "",
+                    "sectionVerticalAlign" : "flex-start"
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "right",
+                        "bodyDropdownAlign" : "left",
+                        "counterColor" : "rgb(234, 0, 30)",
+                        "counterNumberColor" : "rgb(255, 255, 255)",
+                        "defaultIconColor" : "rgb(255, 255, 255)",
+                        "iconActiveColor" : "rgb(255, 255, 255)",
+                        "iconFocusColor" : "rgb(255, 255, 255)",
+                        "iconHoverColor" : "rgb(255, 255, 255)",
+                        "imageUrl" : "",
+                        "markAllReadLabelTextStyle" : "Paragraph2",
+                        "markAllReadTextColor" : "",
+                        "notifLabelTextColor" : "",
+                        "notifLabelTextStyle" : "none",
+                        "notificationBodyColor" : "",
+                        "notificationBodyHoverColor" : "",
+                        "notificationBodyTextStyle" : "none",
+                        "notificationBodyUnreadColor" : "",
+                        "notificationDateTimeColor" : "",
+                        "notificationDateTimeHoverColor" : "",
+                        "notificationDateTimeTextStyle" : "none",
+                        "notificationDateTimeUnreadColor" : "",
+                        "notificationHoverColor" : "#EEF0FD",
+                        "notificationTitleColor" : "",
+                        "notificationTitleHoverColor" : "",
+                        "notificationTitleTextStyle" : "none",
+                        "notificationTitleUnreadColor" : "",
+                        "notificationUnreadColor" : "rgba(255, 255, 255, 0)",
+                        "size" : 24,
+                        "trayBodyColor" : "rgb(255, 255, 255)",
+                        "trayHeaderColor" : "rgb(255, 255, 255)"
+                      },
+                      "definition" : "runtime_platform_notifications:notifications",
+                      "id" : "d8b8d6d3-222a-4e15-9b8f-8311d7dfb9f6",
+                      "type" : "component"
+                    } ],
+                    "id" : "7c9eb863-ce2f-43da-b97f-4dfccb12c769",
+                    "name" : "notifications",
+                    "title" : "notifications",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "itsm_employee_service:userProfileMenu",
+                      "id" : "485d1241-aaf7-4646-9187-5ade5d9b77ae",
+                      "type" : "component"
+                    } ],
+                    "id" : "71a356e3-a941-4994-8f12-8cc93913aec2",
+                    "name" : "userProfileMenu",
+                    "title" : "userProfileMenu",
+                    "type" : "region"
+                  } ],
+                  "definition" : "community_layout:section",
+                  "id" : "6a7f73fb-944c-492e-90a3-569caddf4f52",
+                  "type" : "component"
+                } ],
+                "id" : "7c38ab81-a3cd-4beb-ab38-42c1488c5ebd",
+                "name" : "actions",
+                "title" : "Add component",
+                "type" : "region"
+              } ],
+              "definition" : "community_builder:customizableHeader",
+              "id" : "b5ee3b08-c724-4120-b743-562fe7760654",
+              "type" : "component"
+            } ],
+            "id" : "90258423-d60b-4a15-937f-feb2a48f50c9",
+            "name" : "headerSection",
+            "title" : "Theme Header",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "249768e9-0dd2-4023-b727-0ccaf9a9f568",
+          "type" : "component"
+        } ],
+        "id" : "f1188df3-7b87-41b8-b2bf-0d0caef5de9d",
+        "name" : "header",
+        "title" : "header",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : {
+              "padding" : {
+                "bottom" : "16px",
+                "left" : "0px",
+                "right" : "0px",
+                "top" : "16px"
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"6a4dd7b0-1ffd-4087-bd9d-4b314fcc1e06\",\"columns\":[{\"UUID\":\"1f7de5c1-e008-4951-98fd-66c52024f4f7\",\"columnName\":\"Column 1\",\"columnKey\":\"footerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<div class='slds-p-vertical_x-small slds-grid slds-wrap slds-grid_align-spread slds-grid_vertical-align-center' style='gap:24px;'><div class='slds-grid slds-grid_vertical-align-center'><img src='assets/img/Cumulus-logo.png' alt='Cumulus Logo' style='height:2.5rem; width:auto;'/></div><div class='slds-grid slds-grid_vertical slds-align-start slds-text-align_left slds-text-body_small'><div class='slds-nowrap' style='color:#fff;'><a href='#' style='color:#fff;' class='slds-m-right_x-small'>Privacy Policy</a> · <a href='#' style='color:#fff;' class='slds-m-horizontal_x-small'>Terms</a> · <a href='#' style='color:#fff;' class='slds-m-left_x-small'>Site Map</a></div><div class='slds-m-top_x-small' style='color:#fff;'>© Cumlus. All rights reserved.</div></div></div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "13adc0ba-0035-4550-82db-026c18021dfe",
+              "type" : "component"
+            } ],
+            "id" : "1f7de5c1-e008-4951-98fd-66c52024f4f7",
+            "name" : "footerSection",
+            "title" : "Theme Footer",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "6a4dd7b0-1ffd-4087-bd9d-4b314fcc1e06",
+          "type" : "component"
+        } ],
+        "id" : "b8aa2b66-2876-49ec-808f-b3998cf0c30f",
+        "name" : "footer",
+        "title" : "footer",
+        "type" : "region"
+      } ],
+      "definition" : "itsm_employee_service:siteScopedContainer",
+      "id" : "6e038372-1b72-4c4a-a96b-0c89a6aab974",
+      "type" : "component"
+    }
+  },
+  "urlName" : "scoped-header-and-footer"
+}

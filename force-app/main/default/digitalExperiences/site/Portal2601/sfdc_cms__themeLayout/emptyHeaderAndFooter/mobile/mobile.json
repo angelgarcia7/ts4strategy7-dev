@@ -1,0 +1,36 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "Theme with empty header and footer",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "attributes" : {
+          "dxpStyle" : {
+            "padding" : {
+              "bottom" : "16px",
+              "left" : "16px",
+              "right" : "16px",
+              "top" : "16px"
+            }
+          },
+          "headerLayout" : "LogoCenter",
+          "spaceBetweenSlots" : "16px"
+        },
+        "id" : "455f123b-7c85-4b65-a618-49fc75d9121a"
+      }, {
+        "attributes" : {
+          "dxpStyle" : {
+            "padding" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        },
+        "id" : "5b4a92ac-3927-4323-a1ef-41db3e0dcfb2"
+      } ]
+    }
+  },
+  "urlName" : "theme-with-empty-header-and-footer"
+}

@@ -1,0 +1,5 @@
+{
+  "apiName" : "emptyHeaderAndFooter",
+  "type" : "sfdc_cms__themeLayout",
+  "path" : "themeLayouts"
+}

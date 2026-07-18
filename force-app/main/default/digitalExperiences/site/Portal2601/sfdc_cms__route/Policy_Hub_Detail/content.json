@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Policy Hub",
+  "contentBody" : {
+    "activeViewId" : "policy_hub_detail",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "policy-hub-detail",
+    "urlPrefix" : "policy-hub-detail"
+  },
+  "urlName" : "policy-hub"
+}

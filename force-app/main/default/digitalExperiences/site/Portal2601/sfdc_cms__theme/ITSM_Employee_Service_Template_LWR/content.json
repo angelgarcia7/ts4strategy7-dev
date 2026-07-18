@@ -1,0 +1,19 @@
+{
+  "type" : "sfdc_cms__theme",
+  "title" : "ITSM Employee Service Template (LWR)",
+  "contentBody" : {
+    "activeBrandingSetId" : "ITSM_Employee_Service_Template_LWR",
+    "definitionName" : "itsmemployeeservice",
+    "layouts" : [ {
+      "layoutId" : "emptyHeaderAndFooter",
+      "layoutType" : "EmptyPage"
+    }, {
+      "layoutId" : "snaThemeLayout",
+      "layoutType" : "ServiceNotAvailable"
+    }, {
+      "layoutId" : "scopedHeaderAndFooter",
+      "layoutType" : "Inner"
+    } ]
+  },
+  "urlName" : "itsm-employee-service-template-lwr"
+}

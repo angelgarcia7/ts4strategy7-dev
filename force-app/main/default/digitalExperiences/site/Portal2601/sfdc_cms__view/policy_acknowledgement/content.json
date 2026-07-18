@@ -1,0 +1,58 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Policy Acknowledgement",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"a4b4a75d-323e-4f03-a72f-1a585885ebf7\",\"columns\":[{\"UUID\":\"edc24fd2-0104-4e27-acbe-86417778f795\",\"columnName\":\"Policy Acknowledgement\",\"columnKey\":\"policyAcknowledgement\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "id" : "edc24fd2-0104-4e27-acbe-86417778f795",
+            "name" : "policyAcknowledgement",
+            "title" : "policyAcknowledgement",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "a4b4a75d-323e-4f03-a72f-1a585885ebf7",
+          "type" : "component"
+        } ],
+        "id" : "67e85e01-bb26-46e0-8a27-de0fa9d63a27",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "51f022e5-192d-4174-b1ec-c4a929469e68",
+          "type" : "component"
+        } ],
+        "id" : "0f22e6d5-2fb6-40c0-b5bb-2c821375153c",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "e94cfc79-fc55-4023-9147-34d22066c7f0",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "policy-acknowledgement"
+  },
+  "urlName" : "policy-acknowledgement"
+}

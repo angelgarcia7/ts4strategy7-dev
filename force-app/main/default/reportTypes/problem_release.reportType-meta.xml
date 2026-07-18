@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject></baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>problem-release</description>
+    <label>problem-release</label>
+    <sections>
+        <masterLabel>Releases</masterLabel>
+    </sections>
+    <sections>
+        <masterLabel>Problems</masterLabel>
+    </sections>
+</ReportType>

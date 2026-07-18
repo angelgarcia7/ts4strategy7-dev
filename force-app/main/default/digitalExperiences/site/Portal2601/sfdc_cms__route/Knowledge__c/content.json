@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Knowledge",
+  "contentBody" : {
+    "activeViewId" : "Knowledge",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-knowledge",
+    "urlPrefix" : "knowledge"
+  },
+  "urlName" : "knowledge"
+}
